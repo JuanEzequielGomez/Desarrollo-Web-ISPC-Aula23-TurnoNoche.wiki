@@ -11,11 +11,12 @@
 # Participantes
 
 <ul>
-<li>Jimena Rocio Bertolotti Fontan</li>
+<li>Fabiana Jazmín Amato</li>
+<li>Jimena Rocío Bertolotti Fontan</li>
 <li>Juan Ezequiel Gómez</li>
 <li>Lautaro Ezequiel Monjo</li>
 <li>Melanie Noemí Reyes Medina</li>
-<li>Nicolas Coronel</li>
+<li>Nicolás Coronel</li>
 </ul>
 
 
