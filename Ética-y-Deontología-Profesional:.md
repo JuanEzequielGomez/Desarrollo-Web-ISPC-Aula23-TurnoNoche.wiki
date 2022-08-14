@@ -1,0 +1,27 @@
+# Resolución Caso Práctico 
+
+**1)** Consideramos que **SI** se cometió un delito
+
+**2)** Fue vulnerada la **Ley de Protección de Datos Personales** (Ley 25.326)
+
+**3)** Consideramos que este delito podría ser denunciado en la Oficina de Ciberdelitos del Ministerio Público Fiscal de Córdoba. **¿Por qué?** Porque se revelan datos personales sin consentimiento, lo cual incumple la Ley de Protección de Datos Personales.
+
+**4)** A nuestro criterio, los  responsables de la publicación y de los datos allí contenidos fueron: El dueño de la veterinaria y el programador que hizo la página web, ya que, en primer lugar, el **dueño** no debería haber proporcionado más datos de lo necesario, mientras que el **programador** no debería haber publicado dichos datos, por más que no se lo hayan especificado, pues consideramos que tendría que haber preguntado antes.
+
+# Participantes
+
+<ul>
+<li>Jimena Rocio Bertolotti Fontan</li>
+<li>Juan Ezequiel Gómez</li>
+<li>Lautaro Ezequiel Monjo</li>
+<li>Melanie Noemí Reyes Medina</li>
+<li>Nicolas Coronel</li>
+</ul>
+
+
+
+
+
+
+
+
